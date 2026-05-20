@@ -1,2 +1,2 @@
 # TicTacToe-Minimax
-Agente capaz de jugar al 3 en raya (Tic-Tac-Toe) tomando decisiones óptimas frente a un oponente humano o artificial, utilizando el algoritmo de búsqueda adversaria Minimax (con o sin poda alfa-beta).
+El juego consiste en un tablero de 3×3 celdas donde dos jugadores (el agente y su oponente) colocan alternativamente fichas de tipo X y O. El objetivo es alinear tres fichas iguales en línea recta, ya sea horizontal, vertical o diagonal. El juego finaliza cuando un jugador logra esta alineación o cuando se llenan todas las celdas sin que nadie gane (empate). El problema del 3 en raya es un caso clásico de búsqueda adversaria en Inteligencia Artificial y permite ilustrar la toma de decisiones racionales en entornos competitivos.
